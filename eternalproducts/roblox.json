@@ -1,0 +1,24 @@
+{
+  "Eternal Products": {
+    "pfp": "https://cdn.discordapp.com/attachments/1418668859854164168/1420445293996015758/EP_Logo_Last.png?ex=68d61504&is=68d4c384&hm=d518de25458cb20081dd3ab1bd0c9cd8ac17a96a5512b6061be33d631001b23f&",
+    "matcha": {
+      "payments": [
+        "paypal",
+        "stripe",
+        "crypto",
+        "mastercard",
+        "visa",
+        "american-express",
+        "google-pay",
+        "apple-pay",
+        "bitcoin",
+        "ethereum",
+        "litecoin"
+      ],
+      "lifetime": {
+        "price": "12.5",
+        "url": "https://eternalproduct.com/product/matcha-roblox-cheat-external/"
+      }
+    }
+  }
+}

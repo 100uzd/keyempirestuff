@@ -1,0 +1,63 @@
+{
+  "Eternal Products": {
+    "pfp": "https://cdn.discordapp.com/attachments/1418668859854164168/1420445293996015758/EP_Logo_Last.png?ex=68d61504&is=68d4c384&hm=d518de25458cb20081dd3ab1bd0c9cd8ac17a96a5512b6061be33d631001b23f&",
+    "kernaim": {
+      "7": {
+        "price": "10",
+        "url": "https://eternalproduct.com/product/kernaim-cs2/"
+      },
+      "30": {
+        "price": "20",
+        "url": "https://eternalproduct.com/product/kernaim-cs2/"
+      },
+      "payments": [
+        "paypal",
+        "stripe",
+        "crypto",
+        "visa",
+        "mastercard",
+        "american-express",
+        "google-pay",
+        "apple-pay",
+        "bitcoin",
+        "ethereum",
+        "litecoin"
+      ]
+    },
+    "predator": {
+      "1": {
+        "price": "2.99",
+        "url": "https://eternalproduct.com/product/predator-cs2/"
+      },
+      "7": {
+        "price": "3.99",
+        "url": "https://eternalproduct.com/product/predator-cs2/"
+      },
+      "30": {
+        "price": "7.99",
+        "url": "https://eternalproduct.com/product/predator-cs2/"
+      },
+      "180": {
+        "price": "29.99",
+        "url": "https://eternalproduct.com/product/predator-cs2/"
+      },
+      "365": {
+        "price": "55.99",
+        "url": "https://eternalproduct.com/product/predator-cs2/"
+      },
+      "payments": [
+        "paypal",
+        "stripe",
+        "crypto",
+        "visa",
+        "mastercard",
+        "american-express",
+        "google-pay",
+        "apple-pay",
+        "bitcoin",
+        "ethereum",
+        "litecoin"
+      ]
+    }
+  }
+}

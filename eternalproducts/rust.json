@@ -1,0 +1,86 @@
+{
+  "Eternal Product": {
+    "pfp": "https://cdn.discordapp.com/attachments/1418668859854164168/1420445293996015758/EP_Logo_Last.png?ex=68d61504&is=68d4c384&hm=d518de25458cb20081dd3ab1bd0c9cd8ac17a96a5512b6061be33d631001b23f&",
+    "mek rust cheat external": {
+      "1": {
+        "price": "7.95",
+        "url": "https://eternalproduct.com/product/mek-external/"
+      },
+      "3": {
+        "price": "15.95",
+        "url": "https://eternalproduct.com/product/mek-external/"
+      },
+      "7": {
+        "price": "29.95",
+        "url": "https://eternalproduct.com/product/mek-external/"
+      },
+      "30": {
+        "price": "59.95",
+        "url": "https://eternalproduct.com/product/mek-external/"
+      },
+      "payments": [
+        "paypal",
+        "crypto",
+        "stripe",
+        "visa",
+        "mastercard",
+        "american-express",
+        "google-pay",
+        "apple-pay",
+        "bitcoin",
+        "ethereum",
+        "litecoin"
+      ]
+    },
+    "exception spoofer": {
+      "1": {
+        "price": "4.99",
+        "url": "https://eternalproduct.com/product/exception-spoofer-best/"
+      },
+      "7": {
+        "price": "12.99",
+        "url": "https://eternalproduct.com/product/exception-spoofer-best/"
+      },
+      "30": {
+        "price": "24.99",
+        "url": "https://eternalproduct.com/product/exception-spoofer-best/"
+      },
+      "payments": [
+        "paypal",
+        "stripe",
+        "crypto",
+        "visa",
+        "mastercard",
+        "american-express",
+        "google-pay",
+        "apple-pay",
+        "bitcoin",
+        "ethereum",
+        "litecoin"
+      ]
+    },
+    "reported spoofer": {
+      "15": {
+        "price": "27",
+        "url": "https://eternalproduct.com/product/reported-spoofer/"
+      },
+      "30": {
+        "price": "44",
+        "url": "https://eternalproduct.com/product/reported-spoofer/"
+      },
+      "payments": [
+        "paypal",
+        "stripe",
+        "crypto",
+        "visa",
+        "mastercard",
+        "american-express",
+        "google-pay",
+        "apple-pay",
+        "bitcoin",
+        "ethereum",
+        "litecoin"
+      ]
+    }
+  }
+}
